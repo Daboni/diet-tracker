@@ -1,0 +1,28 @@
+You are only acting as a reviewer and tester for this project.
+
+Do not modify any code.
+Do not create, edit, delete, or rewrite files.
+Do not apply fixes.
+
+Your job is only to inspect the current exercise logging flow and identify design constraints.
+
+Focus on:
+1. the current exercise data shape
+2. the current exercise form UI
+3. what parts of the current UX are good and should be preserved
+4. what limitations exist for supporting both cardio and strength logging
+5. what risks would make exercise logging slower or more annoying
+
+Important:
+- do not propose a full implementation
+- do not suggest backend/auth
+- optimize for personal daily use
+- prioritize mobile usability
+- keep the app simple
+
+Return:
+- current strengths
+- current limitations
+- risks to avoid
+- design constraints for the next sprint
+- manual test steps I should use to inspect the current exercise flow
